@@ -19,7 +19,7 @@
 
 ## 01. Financial AI & Quantitative Research
 
-**Featured research:** [QUANT ADAPTIVE](projects/quant-regime-lab.md) — 9개 ETF, VIX, 무위험금리 기반 멀티에셋 연구. 데이터 파이프라인 구현 기록, EDA 로딩 코드 작성. 기존 실행 기록: 4,250 거래일 × 9 ETF. 전략 및 백테스트는 예정입니다.
+**Featured research:** [QUANT ADAPTIVE](projects/quant-regime-lab.md) — 9개 ETF, VIX, 무위험금리 기반 멀티에셋 연구. 데이터 파이프라인 및 기초 EDA 구현 기록(수익률·변동성·상관관계·낙폭). 기존 실행 기록: 4,250 거래일 × 9 ETF. 전략 및 백테스트는 예정입니다.
 
 | Project | 핵심 내용 | 진행 상태 |
 |---|---|---|
@@ -41,7 +41,7 @@
 |---|---|---|
 | [EXITFLOW / EXITFLOW NEXT](projects/exitflow-next.md) | GIS 기반 퇴장 분산 시뮬레이션 및 AI 인터페이스 | 프로토타입·시연 |
 | [R.HOPE](projects/rhope-ai.md) | 한국어 NLP 기반 발화 분석 및 사전상담 지원 | 연구용 코드·시연 |
-| [GOLDEN-LINK 119](projects/golden-link-119.md) | 화재 대응공백 분석 및 의용소방대 지원 설계 | 시연 기록 |
+| [GOLDEN-LINK 119](projects/golden-link-119.md) | 화재 대응공백 분석 및 의용소방대 지원 설계 | 출품 · 본선 진출 · 시연 기록 |
 
 ## 04. Additional Activities
 
